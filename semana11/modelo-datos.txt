@@ -1,0 +1,28 @@
+Entidad: Reporte
+Campos principales:
+ID del reporte (único)
+Tipo de incidencia
+Descripción
+Fecha y hora
+Estado (pendiente, en revisión, cerrado)
+Propósito:
+Almacenar la información de cada incidencia registrada por los ciudadanos para dar seguimiento y generar evidencia.
+
+Entidad: Usuario
+Campos principales:
+ID del usuario (único)
+Nombre de usuario o alias
+Rol (ciudadano, coordinador, administrador)
+Contacto (correo o Telegram)
+Propósito:
+Identificar a las personas que participan en la plataforma y definir sus permisos y responsabilidades dentro del sistema.
+
+Entidad: Alerta
+Campos principales:
+ID de alerta (único)
+ID del reporte asociado
+Canal de envío (Telegram, correo)
+Fecha y hora de envío
+
+Propósito:
+Notificar a los coordinadores sobre nuevos reportes para asegurar una respuesta rápida y organizada.

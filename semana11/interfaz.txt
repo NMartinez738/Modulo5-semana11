@@ -1,0 +1,8 @@
+La interfaz simple tendría un formulario visible para que los ciudadanos puedan crear una causa, incluyendo campos como título, descripción y categoría.  
+Cada causa mostrada tendría un botón destacado para que otros usuarios puedan apoyarla fácilmente.  
+Junto al botón de apoyo aparecería un contador que muestre el número total de apoyos recibidos.  
+La vista principal incluiría una lista de causas disponibles, ordenadas por relevancia o número de apoyos.  
+Cada causa tendría una tarjeta con información básica y opciones de interacción.  
+El diseño sería claro y minimalista, con énfasis en la participación rápida y accesible.  
+Se incluiría un menú sencillo para navegar entre “Causas activas”, “Mis apoyos” y “Reportes”.  
+La interfaz estaría pensada para ser intuitiva, de modo que cualquier ciudadano pueda participar sin necesidad de conocimientos técnicos.  
